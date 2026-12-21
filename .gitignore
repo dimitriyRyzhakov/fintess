@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+drizzle/
+
+# IDE
+.idea/
+
+# User media
+uploads/
