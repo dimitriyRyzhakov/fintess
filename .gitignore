@@ -8,3 +8,6 @@ drizzle/
 
 # User media
 uploads/
+
+# SDD working files
+.claude/work/

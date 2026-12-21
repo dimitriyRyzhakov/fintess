@@ -1,0 +1,19 @@
+{
+  "enabledPlugins": {
+    "sdd-engineering@ryzhakov-ai-marketplace": true,
+    "engineering-paved-path@ryzhakov-ai-marketplace": true,
+    "research-tools@ryzhakov-ai-marketplace": true,
+    "architecture-review@ryzhakov-ai-marketplace": true,
+    "fastify-best-practices@ryzhakov-ai-marketplace": true,
+    "typescript-expert@ryzhakov-ai-marketplace": true,
+    "zod@ryzhakov-ai-marketplace": true
+  },
+  "extraKnownMarketplaces": {
+    "ryzhakov-ai-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "dimitriyRyzhakov/ryzhakov-ai-marketplace"
+      }
+    }
+  }
+}
