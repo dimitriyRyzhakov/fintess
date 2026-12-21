@@ -1,18 +1,25 @@
 {
   "enabledPlugins": {
-    "sdd-engineering@ryzhakov-ai-marketplace": true,
-    "engineering-paved-path@ryzhakov-ai-marketplace": true,
-    "research-tools@ryzhakov-ai-marketplace": true,
-    "architecture-review@ryzhakov-ai-marketplace": true,
-    "fastify-best-practices@ryzhakov-ai-marketplace": true,
-    "typescript-expert@ryzhakov-ai-marketplace": true,
-    "zod@ryzhakov-ai-marketplace": true
+    "sdd-engineering@ryzhakov-ai-marketplace-stable": true,
+    "engineering-paved-path@ryzhakov-ai-marketplace-stable": true,
+    "research-tools@ryzhakov-ai-marketplace-stable": true,
+    "architecture-review@ryzhakov-ai-marketplace-stable": true,
+    "fastify-best-practices@ryzhakov-ai-marketplace-stable": true,
+    "typescript-expert@ryzhakov-ai-marketplace-stable": true,
+    "zod@ryzhakov-ai-marketplace-stable": true
   },
   "extraKnownMarketplaces": {
     "ryzhakov-ai-marketplace": {
       "source": {
         "source": "github",
         "repo": "dimitriyRyzhakov/ryzhakov-ai-marketplace"
+      }
+    },
+    "ryzhakov-ai-marketplace-stable": {
+      "source": {
+        "source": "github",
+        "repo": "dimitriyRyzhakov/ryzhakov-ai-marketplace",
+        "ref": "stable"
       }
     }
   }

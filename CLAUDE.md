@@ -17,11 +17,11 @@ Known red before any change: one test in `tests/unit/workouts.service.test.ts` (
 
 ## Spec-Driven Development
 
-The `sdd-engineering` plugin is enabled for this project (`.claude/settings.json`). Specs live in `specs/`, working files in `.claude/work/` (not committed).
+The `sdd-engineering` plugin, from the stable channel, is enabled for this project (`.claude/settings.json`). Specs live in `specs/`, working files in `.claude/work/` (not committed).
 
 Set up after cloning:
 
 ```bash
-claude plugin marketplace add dimitriyRyzhakov/ryzhakov-ai-marketplace
-claude plugin install sdd-engineering@ryzhakov-ai-marketplace --scope project
+claude plugin marketplace add dimitriyRyzhakov/ryzhakov-ai-marketplace#stable
+claude plugin install sdd-engineering@ryzhakov-ai-marketplace-stable --scope project
 ```
