@@ -9,12 +9,6 @@
     "zod@ryzhakov-ai-marketplace-stable": true
   },
   "extraKnownMarketplaces": {
-    "ryzhakov-ai-marketplace": {
-      "source": {
-        "source": "github",
-        "repo": "dimitriyRyzhakov/ryzhakov-ai-marketplace"
-      }
-    },
     "ryzhakov-ai-marketplace-stable": {
       "source": {
         "source": "github",
